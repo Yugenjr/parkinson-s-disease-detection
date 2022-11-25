@@ -6,6 +6,8 @@ from src import load_data_set, split_train_and_test_data, feature_scaling_standa
     get_cm_and_accuracy, print_result
 from src.enums import Classifiers
 
+import utils.transport
+import utils.session
 if __name__ == '__main__':
     x, y = load_data_set()
 
